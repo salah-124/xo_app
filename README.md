@@ -1,17 +1,47 @@
-# xo_app
+# XO — Tic-Tac-Toe
 
-A new Flutter project.
+> **Course Task** — built as a course task and included in Salah Ayman's portfolio under Course Tasks.
+
+A Flutter Tic-Tac-Toe game with a start screen, player-turn flow and timed gameplay.
+
+## Features
+
+- Choose who goes first
+- Two-player X/O gameplay on a 3×3 grid
+- Player-turn label on the game screen
+- Game timer
+- Custom X and O artwork and reusable game components
+
+## Tech Stack
+
+Flutter · Dart · Flutter SVG · Gap
+
+## Screenshots
+
+<img src="docs/screenshots/01-pick-who-goes-first.png" alt="Pick Who Goes First" width="240"> <img src="docs/screenshots/02-gameplay.png" alt="Gameplay" width="240">
+
+## Demo
+
+[▶ Watch the demo video](docs/demo.mp4)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+### Requirements
 
-A few resources to get you started if this is your first Flutter project:
+Flutter SDK and a connected device or emulator.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
+
+## Project Status
+
+This project was built as a course task and is included in Salah Ayman's portfolio under Course Tasks.
+
+## Author
+
+**Salah Ayman**  
+GitHub: https://github.com/salah-124
