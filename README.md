@@ -18,7 +18,7 @@ Flutter · Dart · Flutter SVG · Gap
 
 ## Screenshots
 
-<img src="docs/screenshots/01-pick-who-goes-first.png" alt="Pick Who Goes First" width="240"> <img src="docs/screenshots/02-gameplay.png" alt="Gameplay" width="240">
+<img src="docs/screenshots/xo-01.jpg" alt="Pick Who Goes First" width="240"> <img src="docs/screenshots/xo-02.jpg" alt="Gameplay" width="240">
 
 ## Project Structure
 
