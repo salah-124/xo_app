@@ -20,9 +20,18 @@ Flutter · Dart · Flutter SVG · Gap
 
 <img src="docs/screenshots/01-pick-who-goes-first.png" alt="Pick Who Goes First" width="240"> <img src="docs/screenshots/02-gameplay.png" alt="Gameplay" width="240">
 
-## Demo
+## Project Structure
 
-[▶ Watch the demo video](docs/demo.mp4)
+```text
+lib/
+├── main.dart          # app entry point
+├── home_view.dart     # start / pick-who-goes-first screen
+├── game_play_view.dart  # gameplay screen and game logic
+├── coustom_sacfold.dart # reusable scaffold component
+└── coustoms/          # reusable grid, cell-container and text components
+```
+
+A deliberately small course-task structure: two screens composed from reusable custom components in `lib/coustoms`.
 
 ## Getting Started
 
